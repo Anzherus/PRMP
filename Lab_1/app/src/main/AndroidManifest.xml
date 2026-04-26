@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_calculator"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_calculator"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SimpleCalculator"
+        tools:targetApi="31">
+
+        <!-- 1. Splash Screen (точка входа) -->
+        <activity
+            android:name=".presentation.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SimpleCalculator.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Launch: проверяет PIN и направляет дальше -->
+        <activity
+            android:name=".presentation.LaunchActivity"
+            android:exported="false" />
+
+        <!-- 3. PIN Setup -->
+        <activity
+            android:name=".presentation.PinSetupActivity"
+            android:exported="false" />
+
+        <!-- 4. Login -->
+        <activity
+            android:name=".presentation.LoginActivity"
+            android:exported="false" />
+
+        <!-- 5. Main Calculator -->
+        <activity
+            android:name=".presentation.MainActivity"
+            android:exported="false" />
+
+        <!-- 6. Settings -->
+        <activity
+            android:name=".presentation.SettingsActivity"
+            android:exported="false" />
+
+        <!-- 7. History -->
+        <activity
+            android:name=".presentation.HistoryActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

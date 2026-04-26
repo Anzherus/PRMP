@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "334394140145",
+    "project_id": "simplecalculator-8edeb",
+    "storage_bucket": "simplecalculator-8edeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:334394140145:android:e8400baaef737c627c1050",
+        "android_client_info": {
+          "package_name": "com.example.simplecalculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNhzdGVctnTil8QWodcy8fTmPxSysaYdo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

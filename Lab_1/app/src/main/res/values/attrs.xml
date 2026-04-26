@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="calculatorBackground" format="color" />
+    <attr name="calculatorTextColor" format="color" />
+    <attr name="numberButtonColor" format="color" />
+    <attr name="operatorButtonColor" format="color" />
+</resources>

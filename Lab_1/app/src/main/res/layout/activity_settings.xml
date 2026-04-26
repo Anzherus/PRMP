@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="?attr/calculatorBackground">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Настройки"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="?attr/calculatorTextColor"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тема"
+        android:textSize="16sp"
+        android:textColor="?attr/calculatorTextColor"
+        android:alpha="0.6"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupTheme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton
+            android:id="@+id/radioLight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Светлая тема"
+            android:textColor="?attr/calculatorTextColor"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioButton
+            android:id="@+id/radioDark"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Тёмная тема"
+            android:textColor="?attr/calculatorTextColor"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSaveTheme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сохранить тему"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Безопасность"
+        android:textSize="16sp"
+        android:textColor="?attr/calculatorTextColor"
+        android:alpha="0.6"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnChangePin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сменить PIN-код"
+        android:backgroundTint="#FFA500"/>
+
+    <TextView
+        android:id="@+id/tvUserId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="?attr/calculatorTextColor"
+        android:alpha="0.4"
+        android:gravity="center"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>

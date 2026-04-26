@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Светлая тема -->
+    <style name="Theme.SimpleCalculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="calculatorBackground">#F5F5F5</item>
+        <item name="calculatorTextColor">#000000</item>
+        <item name="numberButtonColor">#4A4A4A</item>
+        <item name="operatorButtonColor">#FFA500</item>
+    </style>
+
+    <!-- Тёмная тема -->
+    <style name="Theme.SimpleCalculator.Dark" parent="Theme.SimpleCalculator">
+        <item name="android:statusBarColor">#000000</item>
+        <item name="calculatorBackground">#121212</item>
+        <item name="calculatorTextColor">#FFFFFF</item>
+        <item name="numberButtonColor">#2A2A2A</item>
+        <item name="operatorButtonColor">#FF8C00</item>
+    </style>
+
+    <!-- Стиль для Splash Screen -->
+    <style name="Theme.SimpleCalculator.Splash" parent="Theme.SimpleCalculator">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
